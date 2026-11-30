@@ -1,0 +1,54 @@
+/* Pages publiques de Tête-bêche (assistance, confidentialité) : papier crème et feutre vert,
+   comme l'app. Aucune ressource externe. */
+:root {
+  --paper: #EFEAE1;
+  --panel: #F7F4EE;
+  --ink: #22252A;
+  --muted: #5E6470;
+  --felt: #1C5440;
+  --felt-dark: #123A2C;
+  --gold: #F2B630;
+  --link: #1C5440;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #102A20;
+    --panel: #163528;
+    --ink: #F3EBD8;
+    --muted: #B9C2B6;
+    --link: #F2B630;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 ui-rounded, -apple-system, "SF Pro Rounded", system-ui, sans-serif;
+}
+header {
+  background: linear-gradient(180deg, #2A7357, var(--felt-dark));
+  color: #F3EBD8;
+  padding: 18px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header .brand { color: #F3EBD8; font-weight: 800; font-size: 22px; text-decoration: none; }
+header nav a { color: #F3EBD8; opacity: .8; margin-left: 16px; text-decoration: none; font-weight: 600; }
+header nav a[aria-current="page"] { opacity: 1; color: var(--gold); }
+main { max-width: 680px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 32px 0 8px; }
+h3 { font-size: 18px; margin: 22px 0 4px; }
+p, li { color: var(--ink); }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.lede { font-size: 19px; color: var(--muted); }
+.meta { font-size: 14px; color: var(--muted); }
+a { color: var(--link); font-weight: 600; }
+footer { text-align: center; padding: 24px 16px 40px; color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
